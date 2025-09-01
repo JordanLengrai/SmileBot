@@ -1,0 +1,1102 @@
+import json
+
+def missions():
+        limitations = [{
+                        "conditions": {"allowed_category_ids": [1]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Fusion'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [10]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Potara'
+                      },
+                      { 
+                        "conditions": {"allowed_category_ids": [5]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Hybrid Saiyans'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [6]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Universe Survival Saga' 
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [8]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Realm of Gods' 
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [17]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Pure Saiyans'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [20]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Full Power' 
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [23]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Transformation Boost'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [29]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Movie Heroes'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [16]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Movie Bosses'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [19]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Future Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [21]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Androids'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [24]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Wicked Bloodline' 
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [26]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Time Travelers'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [30]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Gokus Family' 
+                      },
+                      {
+                          "conditions": {"allowed_category_ids": [31]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Vegetas Family'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [36]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Super Saiyan' 
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [38]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Android/Cell Saga' 
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [39]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Kamehameha'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [46]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Final Trump Card'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [11]},
+                        "stage": '712001',
+                        "mission": 'Fighting Legend: Goku - Low-Class Warriors'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [22]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Representatives of Universe 7' 
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [55]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Battle of Wits'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [59]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Power Absoprtion'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [60]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Giant Ape Power'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [62]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Space-Traveling Warriors'  
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [63]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Connected Hope'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [64]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Corroded Body And Mind'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [32]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Artificial Life Forms'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [43]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Target: Goku'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [72]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - GT Heroes'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [73]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - GT Bosses'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [77]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Legendary Existence'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [78]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Sworn Enemies'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [85]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Fused Fighters'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [11]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Low-Class Warriors'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [28]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Joined Forces'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [50]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Inhuman Deeds'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [34]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - DB Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [69]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Planetary Destruction'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [19]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Future Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [8]},
+                        "stage": '741001',
+                        "mission": 'Fighting Legend: Goku GT Edition - Realm Of Gods'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [76]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Mastered Evolution'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [67]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Powerful Comeback'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [44]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Otherworld Warriors'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [37]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Worthy Rivals'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [35]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Siblings Bond'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [50]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Joined Forces'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [14]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Planet Namek Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [40]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Bond Of Master and Disciple'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [45]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Super Saiyan 2'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [53]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Majin Power'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [69]},
+                         "stage": '742001',
+                         "mission": 'Fighting Legend: Vegeta - Planetary Destruction'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [83]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Battle of Fate'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [84]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Power Beyond Super Saiyan'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [11]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Low-Class Warriors'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [30]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Goku Family'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [5]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Pure Saiyans'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [16]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Movie Bosses'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [19]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Future Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [8]},
+                        "stage": '742001',
+                        "mission": 'Fighting Legend: Vegeta - Realm Of Gods'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [17]},
+                        "stage": '788001',
+                        "mission": 'The Deadliest Frieza Biography  - Pure Saiyans'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [25]},
+                        "stage": '788001',
+                        "mission": 'The Deadliest Frieza Biography  - Dragon Ball Seekers'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [14]},
+                        "stage": '788001',
+                        "mission": 'The Deadliest Frieza Biography  - Planet Namek Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [9]},
+                        "stage": '788001',
+                        "mission": 'The Deadliest Frieza Biography  - Majin Buu Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [71]},
+                        "stage": '788001',
+                        "mission": 'The Deadliest Frieza Biography  - Storied Figures'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [44]},
+                        "stage": '788001',
+                        "mission": 'The Deadliest Frieza Biography  - Otherwordly Warrior'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [38]},
+                        "stage": '713001',
+                        "mission": 'Infinite Dragon Ball History - Androids/Cell Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [21]},
+                        "stage": '713001',
+                        "mission": 'Infinite Dragon Ball History - Androids'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [17]},
+                        "stage": '713002',
+                        "mission": 'Infinite Dragon Ball History - Hybrid Saiyans'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [5]},
+                        "stage": '713002',
+                        "mission": 'Infinite Dragon Ball History - Pure Saiyans'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [37]},
+                        "stage": '713003',
+                        "mission": 'Infinite Dragon Ball History - Worthy Rivals'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [31]},
+                        "stage": '713003',
+                        "mission": 'Infinite Dragon Ball History - Vegetas Family'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [30]},
+                        "stage": '713004',
+                        "mission": 'Infinite Dragon Ball History - Gokus Family'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [39]},
+                        "stage": '713004',
+                        "mission": 'Infinite Dragon Ball History - Kamehameha'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [29]},
+                        "stage": '713005',
+                        "mission": 'Infinite Dragon Ball History - Movie Heroes'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [16]},
+                        "stage": '713005',
+                        "mission": 'Infinite Dragon Ball History - Movie Bosses'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [10]},
+                        "stage": '713006',
+                        "mission": 'Infinite Dragon Ball History - Potara'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [26]},
+                        "stage": '713006',
+                        "mission": 'Infinite Dragon Ball History - Time Travelers'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [3]},
+                        "stage": '713007',
+                        "mission": 'Infinite Dragon Ball History - World Tournament'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [33]},
+                        "stage": '713007',
+                        "mission": 'Infinite Dragon Ball History - Youth'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [6]},
+                        "stage": '713008',
+                        "mission": 'Infinite Dragon Ball History - Universe Survival Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [22]},
+                        "stage": '713008',
+                        "mission": 'Infinite Dragon Ball History - Representatives of Universe 7'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [45]},
+                        "stage": '713009',
+                        "mission": 'Infinite Dragon Ball History - Super Saiyan 2'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [9]},
+                        "stage": '713009',
+                        "mission": 'Infinite Dragon Ball History - Majin Buu Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [12]},
+                        "stage": '713010',
+                        "mission": 'Infinite Dragon Ball History - Super Saiyan 3'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [46]},
+                        "stage": '713010',
+                        "mission": 'Infinite Dragon Ball History - Final Trump Card'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [2]},
+                        "stage": '713011',
+                        "mission": 'Infinite Dragon Ball History - Shadow Dragon Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [60]},
+                        "stage": '713011',
+                        "mission": 'Infinite Dragon Ball History - Giant Ape Power'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [27]},
+                        "stage": '713012',
+                        "mission": 'Infinite Dragon Ball History - Universe 6'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [56]},
+                        "stage": '713012',
+                        "mission": 'Infinite Dragon Ball History - Universe 11'
+                      },                     
+                      {
+                        "conditions": {"allowed_category_ids": [11]},
+                        "stage": '713013',
+                        "mission": 'Infinite Dragon Ball History - Low-Class Warriors'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [36]},
+                        "stage": '713013',
+                        "mission": 'Infinite Dragon Ball History - Super Saiyans'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [72]},
+                        "stage": '713014',
+                        "mission": 'Infinite Dragon Ball History - GT Heroes'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [62]},
+                        "stage": '713014',
+                        "mission": 'Infinite Dragon Ball History - Space-Traveling Warriors'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [75]},
+                        "stage": '713015',
+                        "mission": 'Infinite Dragon Ball History - Time Limit'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [48]},
+                        "stage": '713015',
+                        "mission": 'Infinite Dragon Ball History - Revenge'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [79]},
+                        "stage": '713016',
+                        "mission": 'Infinite Dragon Ball History - Bond of Friendship'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [28]},
+                        "stage": '713016',
+                        "mission": 'Infinite Dragon Ball History - Joined Forces'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [40]},
+                        "stage": '713017',
+                        "mission": 'Infinite Dragon Ball History - Bond of Master and Desciple'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [81]},
+                        "stage": '713017',
+                        "mission": 'Infinite Dragon Ball History - Entrusted Will'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [51]},
+                        "stage": '713018',
+                        "mission": 'Infinite Dragon Ball History - Earthlings'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [3]},
+                        "stage": '713018',
+                        "mission": 'Infinite Dragon Ball History - World Tournament'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [13]},
+                        "stage": '713019',
+                        "mission": 'Infinite Dragon Ball History - Giant Form'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [60]},
+                        "stage": '713019',
+                        "mission": 'Infinite Dragon Ball History - Giant Ape Power'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [76]},
+                        "stage": '713020',
+                        "mission": 'Infinite Dragon Ball History - Mastered Evolution'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [54]},
+                        "stage": '713020',
+                        "mission": 'Infinite Dragon Ball History - Rapid Growth'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [87]},
+                        "stage": '713021',
+                        "mission": 'Infinite Dragon Ball History - Bond of Parent and Child'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [19]},
+                        "stage": '713021',
+                        "mission": 'Infinite Dragon Ball History - Future Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [32]},
+                        "stage": '713022',
+                        "mission": 'Infinite Dragon Ball History - Artificial Life Form'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [24]},
+                        "stage": '713022',
+                        "mission": 'Infinite Dragon Ball History - Wicked Bloodline'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [50]},
+                        "stage": '713023',
+                        "mission": 'Infinite Dragon Ball History - Inhuman Deeds'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [70]},
+                        "stage": '713023',
+                        "mission": 'Infinite Dragon Ball History - Defenders of Justice'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [53]},
+                        "stage": '713024',
+                        "mission": 'Infinite Dragon Ball History - Majin Power'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [90]},
+                        "stage": '713024',
+                        "mission": 'Infinite Dragon Ball History - Power of Wishes'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [8]},
+                        "stage": '713025',
+                        "mission": 'Infinite Dragon Ball History - Realm of Gods'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [77]},
+                        "stage": '713025',
+                        "mission": 'Infinite Dragon Ball History - Legendary Existence'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [3]},
+                        "stage": '713026',
+                        "mission": 'Infinite Dragon Ball History - World Tournament'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [89]},
+                        "stage": '713026',
+                        "mission": 'Infinite Dragon Ball History - Earth-Bred Fighters'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [20]},
+                        "stage": '713027',
+                        "mission": 'Infinite Dragon Ball History - Full Power'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [72]},
+                        "stage": '713027',
+                        "mission": 'Infinite Dragon Ball History - GT Heroes'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [31]},
+                        "stage": '713028',
+                        "mission": 'Infinite Dragon Ball History - Vegeta Family'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [26]},
+                        "stage": '713028',
+                        "mission": 'Infinite Dragon Ball History - Time Travelers'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [14]},
+                        "stage": '760001',
+                        "mission": 'Collection of Epic Battles - Planet Namek Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [20]},
+                        "stage": '760001',
+                        "mission": 'Collection of Epic Battles - Full Power'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [78]},
+                        "stage": '760001',
+                        "mission": 'Collection of Epic Battles - Sworn Enemies'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [14]},
+                        "stage": '760002',
+                        "mission": 'Collection of Epic Battles - Planet Namek Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [36]},
+                        "stage": '760002',
+                        "mission": 'Collection of Epic Battles - Super Saiyans'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [77]},
+                        "stage": '760002',
+                        "mission": 'Collection of Epic Battles - Legendary Existence'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [38]},
+                        "stage": '760003',
+                        "mission": 'Collection of Epic Battles - Androids/Cell Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [43]},
+                        "stage": '760003',
+                        "mission": 'Collection of Epic Battles - Target: Goku'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [21]},
+                        "stage": '760003',
+                        "mission": 'Collection of Epic Battles - Androids'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [38]},
+                        "stage": '760004',
+                        "mission": 'Collection of Epic Battles - Androids/Cell Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [76]},
+                        "stage": '760004',
+                        "mission": 'Collection of Epic Battles - Mastered Evolution'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [81]},
+                        "stage": '760004',
+                        "mission": 'Collection of Epic Battles - Entrusted Will'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [52]},
+                        "stage": '761001',
+                        "mission": 'Fearsome Activation! Cell Max - Special Pose'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [88]},
+                        "stage": '761001',
+                        "mission": 'Fearsome Activation! Cell Max - Super Heroes'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [32]},
+                        "stage": '761001',
+                        "mission": 'Fearsome Activation! Cell Max - Artificial Life Forms'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '761002',
+                        "mission": 'Fearsome Activation! Cell Max Finish the stage using a rainbow super team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [20, 21, 22, 23, 24]},
+                        "stage": '761002',
+                        "mission": 'Fearsome Activation! Cell Max Finish the stage using a rainbow extreme team'
+                      },                                         
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '770007',
+                        "mission": 'The Ultimate Red Zone: GT Edition - Finish the stage using a rainbow super team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [20, 21, 22, 23, 24]},
+                        "stage": '770007',
+                        "mission": 'The Ultimate Red Zone: GT Edition - Finish the stage using a rainbow extreme team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '771007',
+                        "mission": 'The Ultimate Red Zone: Movie Edition - Finish the stage using a rainbow super team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [20, 21, 22, 23, 24]},
+                        "stage": '771007',
+                        "mission": 'The Ultimate Red Zone: Movie Edition - Finish the stage using a rainbow extreme team'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [29]},
+                        "stage": '771008',
+                        "mission": 'The Ultimate Red Zone: Movie Edition - Movie Heroes'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [16]},
+                        "stage": '771008',
+                        "mission": 'The Ultimate Red Zone: Movie Edition - Movie Bosses'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [17]},
+                        "stage": '776003',
+                        "mission": 'The Ultimate Red Zone: Movie Edition 2 - Pure Saiyans'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [75]},
+                        "stage": '776007',
+                        "mission": 'The Ultimate Red Zone: Movie Edition 2 - Time Limit'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [29]},
+                        "stage": '776007',
+                        "mission": 'The Ultimate Red Zone: Movie Edition 2 - Movie Heroes'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '772005',
+                        "mission": ' The Ultimate Red Zone: Most Malevolent Clan Edition - Finish the stage using a rainbow super team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [20, 21, 22, 23, 24]},
+                        "stage": '772005',
+                        "mission": 'The Ultimate Red Zone: Most Malevolent Clan Edition - Finish the stage using a rainbow extreme team'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [5]},
+                        "stage": '774006',
+                        "mission": 'The Ultimate Red Zone: Red Ribbon Army - Hybrid Saiyans'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [58]},
+                        "stage": '774006',
+                        "mission": 'The Ultimate Red Zone: Red Ribbon Army - Battle of Wits'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [88]},
+                        "stage": '775005',
+                        "mission": 'The Ultimate Red Zone: Dismal Future - Super Heroes'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [26]},
+                        "stage": '775005',
+                        "mission": 'The Ultimate Red Zone: Dismal Future - Time Travellers'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [26]},
+                        "stage": '775005',
+                        "mission": 'The Ultimate Red Zone: Dismal Future - Time Travellers'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [42]},
+                        "stage": '773003',
+                        "mission": 'The Ultimate Red Zone: SDBH - Dragon Ball Heroes'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [53]},
+                        "stage": '787001',
+                        "mission": 'The Ultimate Red Zone: Majin Buu Saga - Majin Power'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [75]},
+                        "stage": '787002',
+                        "mission": 'The Ultimate Red Zone: Majin Buu Saga - Time Limit'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [67]},
+                        "stage": '787003',
+                        "mission": 'The Ultimate Red Zone: Majin Buu Saga - Resurrected Warriors'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [78]},
+                        "stage": '787004',
+                        "mission": 'The Ultimate Red Zone: Majin Buu Saga - Sworn Enemies'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [84]},
+                        "stage": '787004',
+                        "mission": 'The Ultimate Red Zone: Majin Buu Saga - Power Beyond Super Saiyan'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [72]},
+                        "stage": '765003',
+                        "mission": 'The Wishes Backfire! Birth of the Shadow Dragons - GT Heroes'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [83]},
+                        "stage": '765006',
+                        "mission": 'The Wishes Backfire! Birth of the Shadow Dragons - Battle of Fate'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [90]},
+                        "stage": '765007',
+                        "mission": 'The Wishes Backfire! Birth of the Shadow Dragons - Power of Wishes'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [20]},
+                        "stage": '765008',
+                        "mission": 'The Wishes Backfire! Birth of the Shadow Dragons - Full Power'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [46]},
+                        "stage": '765008',
+                        "mission": 'The Wishes Backfire! Birth of the Shadow Dragons - Final Trump Card'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [28]},
+                        "stage": '781004',
+                        "mission": 'Divine Wrath and Mortal Will - Joined Forces'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [47]},
+                        "stage": '781007',
+                        "mission": 'Divine Wrath and Mortal Will - Exploding Rage'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [81]},
+                        "stage": '781008',
+                        "mission": 'Divine Wrath and Mortal Will - Entrusted Will'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [83]},
+                        "stage": '781009',
+                        "mission": 'Divine Wrath and Mortal Will - Battle of Fate'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [63]},
+                        "stage": '779001',
+                        "mission": 'Intensifying Fights Stage - Connected Hope'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [43]},
+                        "stage": '779002',
+                        "mission": 'Intensifying Fights Stage - Target: Goku'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [52]},
+                        "stage": '779003',
+                        "mission": 'Intensifying Fights Stage - Special Pose'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [83]},
+                        "stage": '784001',
+                        "mission": 'Dokkan Ultimate Excite Battle - Battle of Fate'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [21]},
+                        "stage": '784001',
+                        "mission": 'Dokkan Ultimate Excite Battle - Androids'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [6]},
+                        "stage": '784001',
+                        "mission": 'Dokkan Ultimate Excite Battle - Universe Survival Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [7]},
+                        "stage": '784001',
+                        "mission": 'Dokkan Ultimate Excite Battle - Resurrected Warriors'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [53]},
+                        "stage": '784001',
+                        "mission": 'Dokkan Ultimate Excite Battle - Majin Power'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [12]},
+                        "stage": '784001',
+                        "mission": 'Dokkan Ultimate Excite Battle - Super Saiyan 3'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [28]},
+                        "stage": '784001',
+                        "mission": 'Dokkan Ultimate Excite Battle - Joined Forces'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [36]},
+                        "stage": '784001',
+                        "mission": 'Dokkan Ultimate Excite Battle - Super Saiyans'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [86]},
+                        "stage": '784001',
+                        "mission": 'Dokkan Ultimate Excite Battle - Saiyan Saga'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [37]},
+                        "stage": '784001',
+                        "mission": 'Dokkan Ultimate Excite Battle - Worthy Rival'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '784001',
+                        "mission": 'Dokkan Ultimate Excite Battle - Super Team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [20, 21, 22, 23, 24]},
+                        "stage": '784001',
+                        "mission": 'Dokkan Ultimate Excite Battle - Super Team'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [20]},
+                        "stage": '784002',
+                        "mission": 'Dokkan Ultimate Excite Battle - Full Power'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [21]},
+                        "stage": '784002',
+                        "mission": 'Dokkan Ultimate Excite Battle - Androids'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [1]},
+                        "stage": '784002',
+                        "mission": 'Dokkan Ultimate Excite Battle - Fusion'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [7]},
+                        "stage": '784002',
+                        "mission": 'Dokkan Ultimate Excite Battle - Resurrected Warriors'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [53]},
+                        "stage": '784002',
+                        "mission": 'Dokkan Ultimate Excite Battle - Majin Power'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [13]},
+                        "stage": '784002',
+                        "mission": 'Dokkan Ultimate Excite Battle - Super Saiyan 3'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [24]},
+                        "stage": '784002',
+                        "mission": 'Dokkan Ultimate Excite Battle - Wicked Bloodline'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [8]},
+                        "stage": '784002',
+                        "mission": 'Dokkan Ultimate Excite Battle - Realm of Gods'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [36]},
+                        "stage": '784002',
+                        "mission": 'Dokkan Ultimate Excite Battle - Super Saiyan'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [86]},
+                        "stage": '784002',
+                        "mission": 'Dokkan Ultimate Excite Battle - Saiyan Saga'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '784002',
+                        "mission": 'Dokkan Ultimate Excite Battle - Super Team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [20, 21, 22, 23, 24]},
+                        "stage": '784002',
+                        "mission": 'Dokkan Ultimate Excite Battle - Super Team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [20, 21, 22, 23, 24]},
+                        "stage": '790003',
+                        "mission": 'Supreme Battle Spectacle Dragon Ball Super Edition - Finish the stage using a rainbow extreme team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [20, 21, 22, 23, 24]},
+                        "stage": '790006',
+                        "mission": 'Supreme Battle Spectacle Dragon Ball Super Edition - Finish the stage using a rainbow extreme team'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [92]},
+                        "stage": '790007',
+                        "mission": 'Supreme Battle Spectacle Dragon Ball Super Edition - Super Bosses'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [67]},
+                        "stage": '790007',
+                        "mission": 'Supreme Battle Spectacle Dragon Ball Super Edition - Power of Revival'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [32]},
+                        "stage": '790008',
+                        "mission": 'Supreme Battle Spectacle Dragon Ball Super Edition - Artifical Life Forms'
+                      },
+                      {
+                        "conditions": {"allowed_category_ids": [5]},
+                        "stage": '790008',
+                        "mission": 'Supreme Battle Spectacle Dragon Ball Super Edition - Hybrid Saiyans'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [20, 21, 22, 23, 24]},
+                        "stage": '790008',
+                        "mission": 'Supreme Battle Spectacle Dragon Ball Super Edition - Finish the stage using a rainbow extreme team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '786001',
+                        "mission": 'Dragon Ball Super: Memorial Battle (Movie Edition) - Finish the stage using a rainbow super team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '786002',
+                        "mission": 'Dragon Ball Super: Memorial Battle (Movie Edition) - Finish the stage using a rainbow super team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '786003',
+                        "mission": 'Dragon Ball Super: Memorial Battle (Movie Edition) - Finish the stage using a rainbow super team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '786004',
+                        "mission": 'Dragon Ball Super: Memorial Battle (Movie Edition) - Finish the stage using a rainbow super team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '766001',
+                        "mission": '9th Anniversary! Anniversary Battle  - Finish the stage using a full type team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '766002',
+                        "mission": '9th Anniversary! Anniversary Battle  - Finish the stage using a full type team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '766003',
+                        "mission": '9th Anniversary! Anniversary Battle  - Finish the stage using a full type team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '766004',
+                        "mission": '9th Anniversary! Anniversary Battle  - Finish the stage using a full type team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '766005',
+                        "mission": '9th Anniversary! Anniversary Battle  - Finish the stage using a full type team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '766006',
+                        "mission": '9th Anniversary! Anniversary Battle  - Finish the stage using a full type team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '766007',
+                        "mission": '9th Anniversary! Anniversary Battle  - Finish the stage using a full type team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '766008',
+                        "mission": '9th Anniversary! Anniversary Battle  - Finish the stage using a full type team'
+                      },
+                      {
+                        "conditions": {"requiring_elements": [10, 11, 12, 13, 14]},
+                        "stage": '766009',
+                        "mission": '9th Anniversary! Anniversary Battle  - Finish the stage using a full type team'
+                      },
+                      
+                      
+                      
+                      
+                      ]
+
+
+            
+        return limitations

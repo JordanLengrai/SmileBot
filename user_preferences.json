@@ -1,0 +1,13 @@
+{
+    "auto_team": true,
+    "web_engine": "pyqt5",
+    "exchange_sr": true,
+    "refill_stamina_stones": true,
+    "not_display_sr": true,
+    "links_stage": "23008",
+    "blue_gems_stage": "31003",
+    "green_gems_stage": "30008",
+    "rank_stage": "33003",
+    "clear_interval": [20,20],
+    "enable_clear_interval": true
+}

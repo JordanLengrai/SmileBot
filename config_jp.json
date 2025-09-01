@@ -1,0 +1,11 @@
+{
+    "database_version": "0",
+    "APK_HASH": "5.28.0-f7719947a7fef52a8dedc1cccbbe09f82e4db1245130ff8c08844cea83aaf595",
+    "HOST": "ishin-production.aktsk.jp",
+    "version": "jp",
+    "AGENT": "BNGI0221/23052616 CFNetwork/1209 Darwin/20.2.0",
+    "skip_animation": false,
+    "bundle_id": "jp.co.bandainamcogames.BNGI0211",
+    "token": null,
+    "language": null
+}

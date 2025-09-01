@@ -1,0 +1,15 @@
+# stage <stage_id> <difficulty> <amount>
+stage 10001 2 3
+# Completes area 1
+area 1
+# eza <eza_id> <level> <repeat> : Completes the SAME eza stage and level  multiple times.
+eza 12 30 10
+omegafarm
+omegafarm k
+clash
+zbattle clear
+eza 1 30 5
+capacity 5
+gift
+summon
+etc.
